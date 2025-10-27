@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NewsApp.Pages.NewsDetailPage"
+             Title="Article Details"
+             BackgroundColor="#FAFAFA">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="15">
+            <Image x:Name="NewsImage" HeightRequest="200" Aspect="AspectFill" />
+            <Label x:Name="TitleLabel" FontAttributes="Bold" FontSize="22" Margin="0,10,0,5"/>
+            <Label x:Name="PublishedLabel" FontSize="12" TextColor="#777" Margin="0,0,0,10"/>
+            <Label x:Name="ContentLabel" FontSize="16" LineBreakMode="WordWrap" />
+            <Button Text="Read Full Article" Clicked="OnReadMoreClicked" Margin="0,20,0,0"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
